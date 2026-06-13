@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "note": "Controlled vocabulary for tool attribute tags. Tags are 'namespace:value'. The validator rejects any tag not listed here.",
+  "namespaces": {
+    "lang": {
+      "note": "Primary implementation language(s) of the tool itself. Multiple allowed for polyglot codebases.",
+      "values": [
+        "rust", "go", "c", "cpp", "csharp", "java", "kotlin", "swift",
+        "javascript", "typescript", "python", "ruby", "php", "elixir",
+        "erlang", "scala", "haskell", "lua", "zig", "perl", "shell", "ocaml", "clojure", "dart", "objective-c"
+      ]
+    },
+    "cat": {
+      "note": "What kind of tool it is. Multiple allowed — tag generously.",
+      "values": [
+        "database", "key-value-store", "search-engine", "message-queue",
+        "frontend-framework", "backend-framework", "fullstack-framework", "mobile-framework",
+        "language", "runtime", "editor", "ide", "terminal", "shell-tool", "cli-utility",
+        "version-control", "ci-cd", "build-tool", "bundler", "package-manager",
+        "container", "orchestration", "infra-as-code", "hosting", "paas", "serverless",
+        "observability", "logging", "auth", "payments", "cms", "static-site-generator",
+        "api-tool", "api-gateway", "testing", "linter-formatter", "documentation",
+        "data-pipeline", "analytics", "ml-ai", "vector-database", "browser", "http-server",
+        "proxy", "cache", "collaboration", "design", "game-engine", "desktop-framework",
+        "orm", "realtime", "email", "feature-flags", "secrets", "security"
+      ]
+    },
+    "license": {
+      "note": "open-source = OSI-approved license for the core. source-available = code public under SSPL/BSL/Elastic-style license. Tag BOTH for tools that relicensed (be generous). proprietary = closed source.",
+      "values": ["open-source", "source-available", "proprietary"]
+    },
+    "pricing": {
+      "note": "free = entirely free to use. free-tier = commercial product with a meaningful free tier. paid-only = no free tier beyond trials.",
+      "values": ["free", "free-tier", "paid-only"]
+    },
+    "interface": {
+      "note": "How developers primarily interact with it. Multiple allowed.",
+      "values": ["cli", "web", "ide-extension", "desktop-app", "library", "api", "tui"]
+    },
+    "origin": {
+      "note": "Who made it. yc-backed = went through Y Combinator. big-tech = created at Google/Microsoft/Meta/Amazon/Apple/Netflix-scale company. solo-dev = primarily one person's project at creation. foundation = stewarded by a foundation (Apache, CNCF, Linux Foundation, Mozilla...). startup = VC/startup origin, not YC, not big tech. academic = born in a university/research lab.",
+      "values": ["yc-backed", "big-tech", "solo-dev", "foundation", "startup", "academic"]
+    },
+    "era": {
+      "note": "Decade of first public release.",
+      "values": ["pre-2000", "2000s", "2010s", "2020s"]
+    }
+  }
+}

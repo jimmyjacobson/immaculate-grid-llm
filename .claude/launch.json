@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "devrel-grid",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 5173,
+      "env": {
+        "PATH": "/Users/jimmyjacobson/.nvm/versions/node/v22.18.0/bin:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  ]
+}

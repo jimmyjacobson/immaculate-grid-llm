@@ -1,0 +1,17 @@
+{
+  "name": "devrel-immaculate-grid",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/validate-data.js && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "validate": "node scripts/validate-data.js"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}
