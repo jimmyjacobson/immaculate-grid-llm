@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "tufte-data-viz": {
+      "source": "caylent/tufte-data-viz",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "512dbf0445906a19192c204d25ed3f4b5fbeab38894d3e037c762147ddb61730"
+    }
+  }
+}
